@@ -1,0 +1,6 @@
+{
+  "name": "LocalKart - Local Grocery Marketplace",
+  "description": "Hyperlocal marketplace connecting local grocery retailers directly with customers and delivery partners, featuring live tracking, smart basket comparison, and automated settlement ledgers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
